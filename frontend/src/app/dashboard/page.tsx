@@ -234,6 +234,15 @@ export default function DashboardPage() {
               Cryptographic Tokens
             </p>
           </div>
+
+          <div className="mb-12">
+            <Link
+              href="/portfolio"
+              className="inline-flex items-center justify-center rounded-2xl border border-red-500/30 bg-red-500/10 px-5 py-4 text-sm font-bold uppercase tracking-widest text-red-300 hover:bg-red-500/20 transition"
+            >
+              Open Portfolio Rebalancer
+            </Link>
+          </div>
         </div>
 
         {/* Recent Courses */}

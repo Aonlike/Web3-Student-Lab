@@ -48,4 +48,6 @@ at first.
 At this point, you should switch back to your master branch and make sure it's up to date with Web3
 Student Lab's master branch. Then, create a Pull Request against our main repository.
 
+See our detailed [Pull Request Guide](docs/PR_GUIDE.md) for title conventions, PR description structure, and review readiness.
+
 We will review your PR, and once approved, it will be merged into the project!

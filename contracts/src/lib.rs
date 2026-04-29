@@ -18,6 +18,11 @@ pub mod sai_wrapper;
 pub mod session;
 pub mod staking;
 pub mod verification;
+pub mod portfolio_rebalancer;
+pub mod rebalancer_executor;
+pub mod risk_management;
+pub mod portfolio_health_scorer;
+pub mod trading_halt_manager;
 // Fuzz module uses `std` and legacy Soroban test patterns; keep out of the default test build
 // until it is refreshed for the current SDK (`sequence_number`, token `mint` arity, etc.).
 // #[cfg(test)]
